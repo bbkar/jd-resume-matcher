@@ -1,0 +1,33 @@
+Bharath Kar – Senior Technical Program Manager
+Location: Ashburn, VA | GitHub: github.com/bbkar
+
+SUMMARY
+Senior TPM with 9+ years of experience driving large-scale AI/ML and cloud infrastructure
+programs. Led cross-functional teams at AWS and Capital One. AWS Certified AI Practitioner.
+
+EXPERIENCE
+
+Senior Technical Program Manager – AWS (2021–Present)
+- Led end-to-end delivery of an AI/ML model serving platform across 8 engineering teams
+- Drove Kafka streaming pipeline integration for real-time transaction processing
+- Implemented automated CI/CD deployment frameworks reducing deploy time by 60%
+- Managed incident response and postmortem programs; reduced MTTR by 40%
+- Owned program health dashboards tracking SLOs, risk, and dependency maps in Jira/Confluence
+- Coordinated SOC2 compliance program across security and engineering stakeholders
+
+Senior TPM – Capital One (2018–2021)
+- Led development of an NLP-based AI chatbot integrated with Slack (Python, HuggingFace)
+- Drove OKR alignment across 5 product squads using Agile/Scrum frameworks
+- Managed cloud migration from on-prem to AWS (EC2, S3, RDS, Lambda)
+
+SKILLS
+Python, AWS, GCP, Kafka, Kubernetes, Docker, CI/CD, GitHub Actions, Jira, Confluence,
+Agile, Scrum, OKR, SQL, MongoDB, NLP, LLMs, LangChain, RAG, Stakeholder Management,
+Incident Management, SOC2, SLO/SLA, Risk Management, Roadmap Planning
+
+EDUCATION
+B.S. Computer Science | University of Maryland
+
+CERTIFICATIONS
+- AWS Certified AI Practitioner
+- PMP (Project Management Professional)

@@ -1,0 +1,25 @@
+Senior Technical Program Manager – AI Platform
+
+We are looking for a Senior TPM with 7+ years of experience to lead cross-functional
+AI/ML infrastructure programs across engineering, security, and data teams.
+
+Requirements:
+- 7+ years as a Technical Program Manager or Engineering Program Manager
+- Strong understanding of AI/ML systems, LLMs, and model deployment pipelines
+- Experience with cloud platforms: AWS, GCP, or Azure
+- Hands-on knowledge of Kafka, Kubernetes, and CI/CD pipelines
+- Proficiency in program management tools: Jira, Confluence, OKR frameworks
+- Track record of leading incident management and postmortems at scale
+- Familiarity with security practices: SOC2, GDPR compliance
+- Experience with stakeholder management across VP/Director level
+
+Nice to have:
+- Experience with RAG, LangChain, or vector databases
+- Knowledge of Terraform or Infrastructure-as-Code
+- AWS or GCP certification
+
+Responsibilities:
+- Own end-to-end delivery of the AI platform roadmap
+- Drive cross-team dependency management and risk mitigation
+- Define and track program health KPIs (SLOs, MTTR, cycle time)
+- Lead weekly program reviews and executive status communications
